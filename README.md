@@ -42,7 +42,7 @@ Jupyter Notebook (42.2%), C++ (18.0%), JavaScript (8.6%), Python (8.3%), PHP (8.
 
 | Repository | Latest commit | Date |
 | --- | --- | ---: |
-| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [b74386a](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/b74386a562cbca184f1e4312371b2d1ba1273119) chore: refresh engineering dashboard data | 2026-11-30 |
+| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [72d0751](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/72d075187464a27a7bb5e941a4bec508949b303e) chore: refresh engineering dashboard data | 2026-12-02 |
 | [Random-activities](https://github.com/Comp-Alex/Random-activities) | [30302c9](https://github.com/Comp-Alex/Random-activities/commit/30302c9307e62de289fe6cf3cef16d3a25a11e6f) docs: update engineering journal 2026-11-18 9:45 AM Manila | 2026-11-18 |
 | [Microprocessor-Lab-Activities](https://github.com/Comp-Alex/Microprocessor-Lab-Activities) | [9086b03](https://github.com/Comp-Alex/Microprocessor-Lab-Activities/commit/9086b0370504b33a0e1aac77a8a05536e80c9780) docs: update engineering journal 2026-11-18 9:45 AM Manila | 2026-11-18 |
 | [Computer-Architecture-and-Organization-Lab-Activities](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities) | [2ce8c6d](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities/commit/2ce8c6d42047db767a213460b33866a74ce5c99e) docs: update engineering journal 2026-11-18 9:45 AM Manila | 2026-11-18 |
@@ -56,4 +56,4 @@ Scheduled profile snapshots are recorded in the [engineering activity log](dashb
 
 ---
 
-*Dashboard refreshed 2026-12-02 9:45 AM Manila from the GitHub API.*
+*Dashboard refreshed 2026-12-02 5:45 PM Manila from the GitHub API.*
