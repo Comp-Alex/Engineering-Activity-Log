@@ -158,6 +158,12 @@ def has_non_automated_commit(client: GitHubClient, repository: dict[str, Any], t
     automated_prefixes = (
         "chore: update profile dashboard",
         "docs: update engineering journal",
+        "docs: refresh generated repository dashboard",
+        "update engineering dashboard",
+        "chore: refresh robotics dashboard",
+        "ci: attribute dashboard updates to comp-alex",
+        "test: verify contribution attribution",
+        "test: verify scheduled automation attribution",
     )
     for commit in commits if isinstance(commits, list) else []:
         author = commit.get("author") or {}

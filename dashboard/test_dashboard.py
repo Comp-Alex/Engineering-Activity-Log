@@ -5,8 +5,55 @@ from dashboard.dashboard import (
     GitHubAPIError,
     GitHubClient,
     collect_dashboard_data,
+    has_non_automated_commit,
     sync_collection_repositories,
 )
+
+
+class ActivityDetectionTests(unittest.TestCase):
+    def test_ignores_known_dashboard_and_test_commits(self):
+        commits = [
+            {
+                "author": {"login": "Comp-Alex"},
+                "commit": {"message": "test: verify scheduled automation attribution"},
+            },
+            {
+                "author": {"login": "Comp-Alex"},
+                "commit": {"message": "docs: refresh generated repository dashboard"},
+            },
+        ]
+
+        class FakeClient(GitHubClient):
+            def __init__(self) -> None:
+                super().__init__(None)
+
+            def get_json(self, endpoint):
+                return commits
+
+        self.assertFalse(
+            has_non_automated_commit(
+                FakeClient(), {"full_name": "octocat/activity-lab"}, "2026-12-03"
+            )
+        )
+
+    def test_detects_unrecognized_user_commit(self):
+        class FakeClient(GitHubClient):
+            def __init__(self) -> None:
+                super().__init__(None)
+
+            def get_json(self, endpoint):
+                return [
+                    {
+                        "author": {"login": "Comp-Alex"},
+                        "commit": {"message": "unexpected change"},
+                    }
+                ]
+
+        self.assertTrue(
+            has_non_automated_commit(
+                FakeClient(), {"full_name": "octocat/activity-lab"}, "2026-12-03"
+            )
+        )
 
 
 class SyncCollectionRepositoriesTests(unittest.TestCase):
