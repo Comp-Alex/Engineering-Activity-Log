@@ -25,7 +25,7 @@ I am a Computer Engineering student building practical projects at the intersect
 
 ## Programming Languages
 
-Jupyter Notebook (42.2%), C++ (18.0%), JavaScript (8.6%), Python (8.4%), PHP (8.3%), CSS (7.1%), HTML (5.7%), Assembly (1.6%), PowerShell (0.0%), Batchfile (0.0%), C (0.0%)<br>
+Jupyter Notebook (42.2%), C++ (17.9%), JavaScript (8.6%), Python (8.4%), PHP (8.3%), CSS (7.1%), HTML (5.7%), Assembly (1.6%), PowerShell (0.0%), Batchfile (0.0%), C (0.0%)<br>
 *Measured across the 14 most recently updated public repositories.*
 
 ## Recently Updated Repositories
@@ -42,18 +42,18 @@ Jupyter Notebook (42.2%), C++ (18.0%), JavaScript (8.6%), Python (8.4%), PHP (8.
 
 | Repository | Latest commit | Date |
 | --- | --- | ---: |
-| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [3ea5708](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/3ea5708e47d162d1a8f4ac3f4da264d169aebbdf) chore: refresh engineering dashboard data | 2026-12-03 |
-| [Random-activities](https://github.com/Comp-Alex/Random-activities) | [30302c9](https://github.com/Comp-Alex/Random-activities/commit/30302c9307e62de289fe6cf3cef16d3a25a11e6f) docs: update engineering journal 2026-11-18 9:45 AM Manila | 2026-11-18 |
-| [Microprocessor-Lab-Activities](https://github.com/Comp-Alex/Microprocessor-Lab-Activities) | [9086b03](https://github.com/Comp-Alex/Microprocessor-Lab-Activities/commit/9086b0370504b33a0e1aac77a8a05536e80c9780) docs: update engineering journal 2026-11-18 9:45 AM Manila | 2026-11-18 |
-| [Computer-Architecture-and-Organization-Lab-Activities](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities) | [a91c390](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities/commit/a91c39077bf4911dfe3d979c51de7288a7fb3ade) test: verify scheduled automation attribution | 2026-12-03 |
-| [Control-Systems-Lab-Activities](https://github.com/Comp-Alex/Control-Systems-Lab-Activities) | [498c2ec](https://github.com/Comp-Alex/Control-Systems-Lab-Activities/commit/498c2ec66b7986cebb5d3f65eb570e430d641b1a) test: verify scheduled automation attribution | 2026-12-03 |
+| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [f5966d8](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/f5966d80a03e08fb9c8c387547627b06691606f0) docs: update engineering journal 2026-12-03 9:48 PM Manila | 2026-12-03 |
+| [Random-activities](https://github.com/Comp-Alex/Random-activities) | [081f60e](https://github.com/Comp-Alex/Random-activities/commit/081f60e2dbc93528003844d6cc50bf5ece1e654e) docs: update engineering journal 2026-12-03 9:48 PM Manila | 2026-12-03 |
+| [Microprocessor-Lab-Activities](https://github.com/Comp-Alex/Microprocessor-Lab-Activities) | [e99238f](https://github.com/Comp-Alex/Microprocessor-Lab-Activities/commit/e99238f56fa59e2ee818f65ca4310e7f843f370d) docs: update engineering journal 2026-12-03 9:48 PM Manila | 2026-12-03 |
+| [Computer-Architecture-and-Organization-Lab-Activities](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities) | [5d63315](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities/commit/5d63315e3d2d9c09094fedc3fcb7b67f06c1e624) docs: update engineering journal 2026-12-03 9:48 PM Manila | 2026-12-03 |
+| [Control-Systems-Lab-Activities](https://github.com/Comp-Alex/Control-Systems-Lab-Activities) | [c0fd237](https://github.com/Comp-Alex/Control-Systems-Lab-Activities/commit/c0fd237b7a46841f4e3dda21a5930bade5c55dc1) docs: update engineering journal 2026-12-03 9:48 PM Manila | 2026-12-03 |
 
 ## Engineering Journal
 
-**Today's summary:** GitHub recorded non-dashboard pushes to 1 public repository today: Engineering-Activity-Log. This journal entry captures the current profile and repository snapshot.
+**Today's summary:** No non-dashboard repository pushes were recorded on 2026-12-04. This entry captures the daily profile snapshot and keeps the engineering journal continuous; it does not infer coding activity from an unchanged repository list.
 
 Scheduled profile snapshots are recorded in the [engineering activity log](dashboard/activity-log.md). The journal continues on quiet repository days too; an unchanged repository list is not treated as proof of inactivity.
 
 ---
 
-*Dashboard refreshed 2026-12-03 9:47 PM Manila from the GitHub API.*
+*Dashboard refreshed 2026-12-04 1:45 AM Manila from the GitHub API.*
