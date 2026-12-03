@@ -42,18 +42,18 @@ Jupyter Notebook (42.2%), C++ (18.0%), JavaScript (8.6%), Python (8.4%), PHP (8.
 
 | Repository | Latest commit | Date |
 | --- | --- | ---: |
-| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [72d0751](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/72d075187464a27a7bb5e941a4bec508949b303e) chore: refresh engineering dashboard data | 2026-12-02 |
+| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [3ea5708](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/3ea5708e47d162d1a8f4ac3f4da264d169aebbdf) chore: refresh engineering dashboard data | 2026-12-03 |
 | [Random-activities](https://github.com/Comp-Alex/Random-activities) | [30302c9](https://github.com/Comp-Alex/Random-activities/commit/30302c9307e62de289fe6cf3cef16d3a25a11e6f) docs: update engineering journal 2026-11-18 9:45 AM Manila | 2026-11-18 |
 | [Microprocessor-Lab-Activities](https://github.com/Comp-Alex/Microprocessor-Lab-Activities) | [9086b03](https://github.com/Comp-Alex/Microprocessor-Lab-Activities/commit/9086b0370504b33a0e1aac77a8a05536e80c9780) docs: update engineering journal 2026-11-18 9:45 AM Manila | 2026-11-18 |
-| [Computer-Architecture-and-Organization-Lab-Activities](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities) | [56b0031](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities/commit/56b00315a123ee636a4a3205156c5e83a828e786) docs: refresh generated repository dashboard | 2026-12-02 |
-| [Control-Systems-Lab-Activities](https://github.com/Comp-Alex/Control-Systems-Lab-Activities) | [3a88a01](https://github.com/Comp-Alex/Control-Systems-Lab-Activities/commit/3a88a0199d7feca7c573a4d953d48814c713854b) Update engineering dashboard | 2026-12-02 |
+| [Computer-Architecture-and-Organization-Lab-Activities](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities) | [d060e23](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities/commit/d060e231bc3fd6bd1b96ab63336da6c72d43eae6) ci: attribute dashboard updates to Comp-Alex | 2026-12-03 |
+| [Control-Systems-Lab-Activities](https://github.com/Comp-Alex/Control-Systems-Lab-Activities) | [b705723](https://github.com/Comp-Alex/Control-Systems-Lab-Activities/commit/b705723c5f2773a6641400983e6c1f76d5398038) ci: attribute dashboard updates to Comp-Alex | 2026-12-03 |
 
 ## Engineering Journal
 
-**Today's summary:** No non-dashboard repository pushes were recorded on 2026-12-03. This entry captures the daily profile snapshot and keeps the engineering journal continuous; it does not infer coding activity from an unchanged repository list.
+**Today's summary:** GitHub recorded non-dashboard pushes to 3 public repositories today: Computer-Architecture-and-Organization-Lab-Activities, Control-Systems-Lab-Activities, MazeBot-Finals-in-Microprocessor-Lab. This journal entry captures the current profile and repository snapshot.
 
 Scheduled profile snapshots are recorded in the [engineering activity log](dashboard/activity-log.md). The journal continues on quiet repository days too; an unchanged repository list is not treated as proof of inactivity.
 
 ---
 
-*Dashboard refreshed 2026-12-03 9:45 AM Manila from the GitHub API.*
+*Dashboard refreshed 2026-12-03 5:45 PM Manila from the GitHub API.*
