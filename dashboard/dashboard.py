@@ -527,6 +527,10 @@ def sync_collection_repositories(
             try:
                 contents = write_client.get_json(endpoint)
             except GitHubAPIError as error:
+                if error.status == 401:
+                    raise RuntimeError(
+                        "REPO_ACTIVITY_TOKEN was rejected (HTTP 401); refresh the repository Actions secret."
+                    ) from error
                 if error.status in (401, 403):
                     skipped.append(f"{repository['full_name']}: {error.status}")
                     print(
@@ -582,6 +586,10 @@ def sync_collection_repositories(
                         ).decode("ascii")
                         write_client.put_json(endpoint, payload)
                     except GitHubAPIError as retry_error:
+                        if retry_error.status == 401:
+                            raise RuntimeError(
+                                "REPO_ACTIVITY_TOKEN was rejected (HTTP 401); refresh the repository Actions secret."
+                            ) from retry_error
                         if retry_error.status in (401, 403, 404, 409, 422):
                             skipped.append(f"{repository['full_name']}: {retry_error.status}")
                             print(
@@ -593,6 +601,10 @@ def sync_collection_repositories(
                         raise
                     print(f"Updated: {repository['full_name']}/{log_path}")
                     continue
+                if error.status == 401:
+                    raise RuntimeError(
+                        "REPO_ACTIVITY_TOKEN was rejected (HTTP 401); refresh the repository Actions secret."
+                    ) from error
                 if error.status in (401, 403):
                     skipped.append(f"{repository['full_name']}: {error.status}")
                     print(

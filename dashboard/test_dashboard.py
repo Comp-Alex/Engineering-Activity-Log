@@ -57,6 +57,52 @@ class ActivityDetectionTests(unittest.TestCase):
 
 
 class SyncCollectionRepositoriesTests(unittest.TestCase):
+    def test_sync_fails_when_collection_token_is_rejected(self):
+        config = {
+            "github_username": "octocat",
+            "collection_repo_name_keywords": ["activities", "lab"],
+            "collection_repo_names": [],
+            "collection_repo_excluded_names": [],
+            "collection_log_path": ".github/engineering-activity-log.md",
+            "recent_repository_limit": 3,
+            "focus_areas": ["Robotics"],
+        }
+        repo = {
+            "full_name": "octocat/activity-lab",
+            "name": "activity-lab",
+            "html_url": "https://github.com/octocat/activity-lab",
+            "updated_at": "2026-10-25T12:00:00Z",
+        }
+
+        class FakeReadClient(GitHubClient):
+            def __init__(self) -> None:
+                super().__init__(None)
+
+            def get_json(self, endpoint):
+                if endpoint == "/users/octocat":
+                    return {"public_repos": 1}
+                raise AssertionError(f"Unexpected read endpoint: {endpoint}")
+
+            def get_repositories(self, username):
+                return [repo]
+
+        class FakeWriteClient(GitHubClient):
+            def __init__(self) -> None:
+                super().__init__("invalid-token")
+
+            def get_json(self, endpoint):
+                raise GitHubAPIError(401, '{"message":"Bad credentials"}')
+
+        with self.assertRaisesRegex(RuntimeError, "REPO_ACTIVITY_TOKEN was rejected"):
+            sync_collection_repositories(
+                FakeReadClient(),
+                FakeWriteClient(),
+                config,
+                "2026-10-25",
+                "0945",
+                "9:45 AM",
+            )
+
     def test_sync_continues_when_collection_read_access_is_denied(self):
         config = {
             "github_username": "octocat",
