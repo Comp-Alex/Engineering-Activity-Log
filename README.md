@@ -42,11 +42,11 @@ Jupyter Notebook (39.7%), C++ (16.9%), JavaScript (14.0%), Python (8.0%), PHP (7
 
 | Repository | Latest commit | Date |
 | --- | --- | ---: |
-| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [ece15e5](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/ece15e5f4f1a8c804337e4b38a6618768e9343ca) docs: update engineering journal 2026-12-12 1:45 AM Manila | 2026-12-12 |
-| [Random-activities](https://github.com/Comp-Alex/Random-activities) | [07fc527](https://github.com/Comp-Alex/Random-activities/commit/07fc52727d529f2b6b07ebeadac5ccccb28ca3b0) docs: update engineering journal 2026-12-12 1:45 AM Manila | 2026-12-12 |
-| [Microprocessor-Lab-Activities](https://github.com/Comp-Alex/Microprocessor-Lab-Activities) | [bf2fe66](https://github.com/Comp-Alex/Microprocessor-Lab-Activities/commit/bf2fe6682103d106196dc77a11d7119dab8097cd) docs: update engineering journal 2026-12-12 1:45 AM Manila | 2026-12-12 |
-| [Computer-Architecture-and-Organization-Lab-Activities](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities) | [95dfdda](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities/commit/95dfddab20b3ce482c7ce4a170178fb1b0b29d17) docs: refresh generated repository dashboard | 2026-12-12 |
-| [Control-Systems-Lab-Activities](https://github.com/Comp-Alex/Control-Systems-Lab-Activities) | [49bd404](https://github.com/Comp-Alex/Control-Systems-Lab-Activities/commit/49bd404f78e2d6dc91ffe6b677417c5f30e7ef70) Update engineering dashboard | 2026-12-12 |
+| [Software-Design-Lab-Activities](https://github.com/Comp-Alex/Software-Design-Lab-Activities) | [7ddb42a](https://github.com/Comp-Alex/Software-Design-Lab-Activities/commit/7ddb42a96454f932be347afb050f10772a591ca8) chore: refresh engineering dashboard data | 2026-12-12 |
+| [Random-activities](https://github.com/Comp-Alex/Random-activities) | [b92ef5a](https://github.com/Comp-Alex/Random-activities/commit/b92ef5a3fe0389192c18075374a6b47044521201) docs: update engineering journal 2026-12-13 9:45 AM Manila | 2026-12-12 |
+| [Microprocessor-Lab-Activities](https://github.com/Comp-Alex/Microprocessor-Lab-Activities) | [84239f5](https://github.com/Comp-Alex/Microprocessor-Lab-Activities/commit/84239f5d438639b194a613c37ac36ff20440f900) docs: update engineering journal 2026-12-13 9:45 AM Manila | 2026-12-12 |
+| [Computer-Architecture-and-Organization-Lab-Activities](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities) | [f14903c](https://github.com/Comp-Alex/Computer-Architecture-and-Organization-Lab-Activities/commit/f14903cad5eea9f30662dff6a5262f5fd7ac99f3) docs: update engineering journal 2026-12-13 9:45 AM Manila | 2026-12-12 |
+| [Control-Systems-Lab-Activities](https://github.com/Comp-Alex/Control-Systems-Lab-Activities) | [923a6a6](https://github.com/Comp-Alex/Control-Systems-Lab-Activities/commit/923a6a6f42c08e972b6cc45b463e149a4550fecb) docs: update engineering journal 2026-12-13 9:45 AM Manila | 2026-12-12 |
 
 ## Engineering Journal
 
@@ -56,4 +56,4 @@ Scheduled profile snapshots are recorded in the [engineering activity log](dashb
 
 ---
 
-*Dashboard refreshed 2026-12-13 9:45 AM Manila from the GitHub API.*
+*Dashboard refreshed 2026-12-13 5:45 PM Manila from the GitHub API.*
